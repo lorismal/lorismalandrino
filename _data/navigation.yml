@@ -1,0 +1,10 @@
+# main links
+main:
+  - title: "Esperienze"
+    url: /cv/#esperienze-professionali
+  - title: "Istruzione"
+    url: /cv/#istruzione
+  - title: "Competenze"
+    url: /cv/#competenze
+  - title: "CV completo"
+    url: /cv/
